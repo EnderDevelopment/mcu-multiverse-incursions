@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "tvamultiverse",
+  "version": "1.0.0",
+  "name": "T.V.A. Multiverse",
+  "environment": "*",
+  "entrypoints": {"main": ["com.enderdevelopment.tvamultiverse.TvaMultiverseMod"]},
+  "depends": {"fabricloader": ">=0.20.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*"}
+}
